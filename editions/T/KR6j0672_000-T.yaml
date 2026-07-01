@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0672/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂經大瑜伽祕密心地法門義訣
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T39/T39n1798.xml
+    old_id: T39n1798
+hash: sha256:7e0e3d1792a5e05cf98abd252c66983cca389045b60cbe52cc0edfd90e88e712

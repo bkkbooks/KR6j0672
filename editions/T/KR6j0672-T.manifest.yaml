@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0672/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0672/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂經大瑜伽祕密心地法門義訣
+  identifiers:
+    krp: KR6j0672
+    cbeta: T39n1798
+    cbeta_old_id: T39n1798
+    authorityid: CA0001626
+    json_key: T1798
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T39/T39n1798.xml
+    old_id: T39n1798
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0672_000-T.yaml, hash: 'sha256:7e0e3d1792a5e05cf98abd252c66983cca389045b60cbe52cc0edfd90e88e712'}
+  - {seq: 1, filename: KR6j0672_001-T.yaml, hash: 'sha256:4c280d08058c47b95cca4290776b0d54f7b77c20f2f6bb3b774c869554a27108'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0672_000-T.markers.yaml, hash: 'sha256:77aa550382ef7d11617cd169d41980b9eab3d5b0028773dbd920d6ceeccb8daa'}
+  - {seq: 1, role: markers, filename: assets/KR6j0672_001-T.markers.yaml, hash: 'sha256:43847acde3c66bf4b107382d34ab57818c77229b1abcb9d8fb2bc2b8c5c25ae4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0672_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 18777
+  label: '金剛頂經大瑜伽祕密心地法門
+
+    義訣卷上'
+  type: juan
+  level: 1
+hash: sha256:9c5f23b41caaaa205af4274af5c2c99dae2f008c9be0430013d33f1547318c22
