@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0672_000.yaml, hash: 'sha256:7e0e3d1792a5e05cf98abd252c66983cca389045b60cbe52cc0edfd90e88e712'}
-  - {seq: 1, filename: KR6j0672_001.yaml, hash: 'sha256:98683fbed2bb53a265d4b609bc01b716e592fe097431fc9ee46bc67a4435279d'}
+  - {seq: 1, filename: KR6j0672_001.yaml, hash: 'sha256:4c280d08058c47b95cca4290776b0d54f7b77c20f2f6bb3b774c869554a27108'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0672_001.markers.yaml, hash: 'sha256:b8bffc5e6f514ad176a57175fc00bab94019eb0a983a19fe3a88a403ed0fdb24'}
+  - {seq: 0, role: markers, filename: assets/KR6j0672_000.markers.yaml, hash: 'sha256:a9eaf7f5b0e2e02b4e23784b897a7b269276beb8095a54533960c01bb7a8ca86'}
+  - {seq: 1, role: markers, filename: assets/KR6j0672_001.markers.yaml, hash: 'sha256:75e034e1fde48ca7e4f26dcab49ce0bdd5109f775b7f36423119da28020a7fbb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -38,7 +39,4 @@ table_of_contents:
     義訣卷上'
   type: juan
   level: 1
-hash: sha256:d8a2cb56902bedb0ee895e082b2d959299cb8ecbcf546495f7e12dc1681a230a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:28d92ca968343166bf602afbe6396df2385c3671135cc181d206892946c72e7c
