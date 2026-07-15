@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0672/v1
 canonical_location: https://kanripo.org/bkk/KR6j0672/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛頂經大瑜伽祕密心地法門義訣
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0672_000.yaml, hash: 'sha256:7e0e3d1792a5e05cf98abd252c66983cca389045b60cbe52cc0edfd90e88e712'}
-  - {seq: 1, filename: KR6j0672_001.yaml, hash: 'sha256:4c280d08058c47b95cca4290776b0d54f7b77c20f2f6bb3b774c869554a27108'}
+  - {seq: 1, filename: KR6j0672_001.yaml, hash: 'sha256:ce4134444fc53a01d5e2a33f6373994a7c38174fa4fc21c5e34300dff4e19d86'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0672_000.markers.yaml, hash: 'sha256:a9eaf7f5b0e2e02b4e23784b897a7b269276beb8095a54533960c01bb7a8ca86'}
-  - {seq: 1, role: markers, filename: assets/KR6j0672_001.markers.yaml, hash: 'sha256:75e034e1fde48ca7e4f26dcab49ce0bdd5109f775b7f36423119da28020a7fbb'}
+  - {seq: 1, role: markers, filename: assets/KR6j0672_001.markers.yaml, hash: 'sha256:b161a2e1cd4561531621192befd3edccbee5476e58e669d067ab581df7aee793'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,4 +39,7 @@ table_of_contents:
     義訣卷上'
   type: juan
   level: 1
-hash: sha256:28d92ca968343166bf602afbe6396df2385c3671135cc181d206892946c72e7c
+hash: sha256:27d7a03ee7206dd3a5016d37d98cd64fcb16706f6abef2a64e8935832d431b45
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
